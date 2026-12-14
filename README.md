@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Tineson 👋
 
-<!--
-**Tineson1990/Tineson1990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
+Software developer interested in [technology].
 
-Here are some ideas to get you started:
+- 🔭 Working on: [A lot]
+- 🌱 Learning: [technologies]
+- 🤝 Interested in collaborating on: [Anything]
+- 📫 Reach me at: [ profile link]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Tech stack
+[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?...?)
+[Python](https://img.shields.io/badge/Python-3776AB?...?)
+
+## Outside coding
+[I just like to spend time with family!!!]
+```
+
+Remove the template comments and the `<!-- -->` block. Keep the introduction short, avoid excessive stats widgets, and only list technologies you can confidently discuss.
