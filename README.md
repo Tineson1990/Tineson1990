@@ -14,7 +14,4 @@ Software developer interested in [technology].
 [Python](https://img.shields.io/badge/Python-3776AB?...?)
 
 ## Outside coding
-[I just like to spend time with family!!!]
-```
-
-Remove the template comments and the `<!-- -->` block. Keep the introduction short, avoid excessive stats widgets, and only list technologies you can confidently discuss.
+I enjoy spending time with family.
