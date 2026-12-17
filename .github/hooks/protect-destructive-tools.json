@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "matcher": "bash",
+        "bash": "python3 -c 'import json,re,sys; p=json.load(sys.stdin); text=json.dumps(p.get(\"toolArgs\", {})).lower(); patterns=[r\"\\brm\\s+(?:-[^\\s]+\\s+)*[/~.]\", r\"\\b(?:shred|mkfs(?:\\.[^\\s]+)?|shutdown|reboot)\\b\", r\"\\bgit\\s+(?:reset\\s+--hard|clean\\s+-[^\\s]*f)\", r\"\\bdd\\b[^\\n]*\\bof=/\", r\"\\bfind\\b[^\\n]*-(?:delete|exec\\s+rm)\"]; deny=any(re.search(pattern,text,re.I) for pattern in patterns); print(json.dumps({\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Blocked by protect-destructive-tools: destructive command detected.\"} if deny else {}))'",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}
